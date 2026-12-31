@@ -137,6 +137,7 @@
             <li>Saved area information, such as your selected or saved home area.</li>
             <li>App usage information necessary to operate, improve, secure, and troubleshoot the app.</li>
             <li>Device and technical information, such as app version, device type, operating system version, diagnostics, and crash-related information.</li>
+            <li>Your nickname, picture, friends, shared trails with their mood stamps and words, and stamps, if you use sharing with friends (version 1.3.0 and later).</li>
             <li>Support communications if you contact us.</li>
           </ul>
           <p>Roamie uses this information to:</p>
@@ -312,6 +313,19 @@
             <li>You may choose not to manually save certain areas.</li>
           </ul>
           <p>If you do not provide certain information, some Roamie features may be limited or unavailable. For example, if you deny location permission, Roamie may not be able to show nearby places based on your current location.</p>
+          <h3 id="4-9-friends-and-shared-trails">4.9 Friends and Shared Trails</h3>
+          <p>In version 1.3.0 and later, you can share a day&#39;s trail with friends. This is optional, and nothing is shared unless you tap Share with friends. If you use it, we store:</p>
+          <ul>
+            <li>A nickname you choose. It does not have to be your real name.</li>
+            <li>A picture, if you choose one. The app reads only the photo you pick, cuts it to a small square, and leaves out the place, time and other details stored in the photo.</li>
+            <li>Your friends, open friend requests, invitation codes (only in a form that cannot be turned back into the code), and the people you blocked.</li>
+            <li>The trail you share, after your edits: coordinates, times, and height above sea level where available, with its day and distance.</li>
+            <li>The mood stamp you choose for a shared trail, and the words you add, if any. Both can tell something personal, for example the stamp for a hospital visit. You choose what to add, and only your friends see it.</li>
+            <li>The stamps you give and receive.</li>
+            <li>Reports you send about another person: the reason, the nickname at that time, which shared trail it is about, and the words on that trail. If the report is about a picture, a copy of the picture.</li>
+          </ul>
+          <p>If you allow it, the app uses the camera to scan a friend&#39;s QR code. This happens on your device. No picture is saved or sent.</p>
+          <p>Before a trail is sent, the app leaves out the area within at least 300 meters of your saved home, the last 30 minutes, and the parts you erased. Where you erased a part, a straight line may be drawn instead. Our server checks the home area and the last 30 minutes again. Please check the preview before you share, because a trail can still show places you visit, such as your workplace or school.</p>
           <h2 id="5-how-we-use-information">5. How We Use Information</h2>
           <p>Roamie uses information for the purposes described below.</p>
           <h3 id="5-1-to-provide-roamie-s-core-features">5.1 To Provide Roamie&#39;s Core Features</h3>
@@ -439,12 +453,15 @@
           <p>For example, if you contact support and ask us to investigate an issue involving your account, we may access account-related information needed to respond to your request.</p>
           <h3 id="8-6-partners-including-data-brokers">8.6 Partners, Including Data Brokers</h3>
           <p>With your tracking permission, we share the information listed in section 9 with partners, including data brokers, for partner mobility insights. These partners may combine it with information from other sources and use it for their own purposes under their own privacy policies.</p>
+          <h3 id="8-7-friends-you-approve">8.7 Friends You Approve</h3>
+          <p>Only people who sent or received an invitation, and were approved, become your friends. Before that, a person who opens your invitation, or to whom you send a request, can see your nickname, but not your picture or your trails. All of your friends, including those you add later, can see your nickname, your picture, and every trail you share, with its mood stamp and words, until you delete it. You can see which friend gave which stamp. A friend could keep a copy, such as a screenshot, which Roamie cannot delete.</p>
+          <p>You can delete a shared trail, remove a friend, block a person, or report a person in the app at any time. When you remove or block a friend, you no longer see each other&#39;s trails.</p>
           <h2 id="9-advertising-tracking-and-sale-of-personal-information">9. Tracking, Data Brokers, and Sale of Personal Information</h2>
           <p>Roamie asks for permission through Apple&#39;s App Tracking Transparency (ATT) prompt. Only if you choose &quot;Allow&quot; do we share the following information with partners, including data brokers, for partner mobility insights:</p>
           <ul>
             <li>Your Roamie account identifier (an internal ID, not your Apple ID, name, or email address).</li>
             <li>Your saved home location and home area.</li>
-            <li>Location history that the app sends to Roamie, including coordinates, time, accuracy, and the area, city, and neighborhood derived from them. Height above sea level is not included.</li>
+            <li>Location history that the app sends to Roamie, including coordinates, time, accuracy, and the area, city, and neighborhood derived from them. Height above sea level is not included. Trails you share with friends, your nickname, picture, friends, and stamps are not included.</li>
             <li>Your age group, gender, and the travel mood and preference scores you set during onboarding.</li>
           </ul>
           <p>We record your ATT choice on our server. Location information is shared only if it was collected while tracking was allowed. If you choose &quot;Ask App Not to Track&quot;, or later turn tracking off in iOS Settings, we do not share information collected after that with these partners. Information already shared before you changed your choice cannot be recalled from partners by Roamie.</p>
@@ -475,6 +492,10 @@
           <h3 id="11-5-technical-logs-and-diagnostics">11.5 Technical Logs and Diagnostics</h3>
           <p>Technical logs and diagnostic information may be retained for a limited period to maintain security, debug issues, improve reliability, and prevent abuse.</p>
           <p>We may retain aggregated or de-identified information for longer periods where it no longer identifies you.</p>
+          <h3 id="11-6-friends-and-shared-trails">11.6 Friends and Shared Trails</h3>
+          <p>Shared trails and their stamps are kept until you delete the trail or your account. Your nickname and friends are kept until you delete your account or remove the friend. Your picture is kept until you replace or remove it, or delete your account. Invitation codes stop working after 7 days.</p>
+          <p>Reports are kept for 180 days so that we can review them, also if one of the accounts is deleted. If someone blocked you, that block stays after you delete your account until that person removes it or deletes their own account. For this we keep an internal key that does not contain your name or email address, and the nickname at that time. A report also keeps the words on the trail it is about, or a copy of the reported picture.</p>
+          <p>If we find that a report is right, we can delete the shared trail or picture, change the nickname, or stop sharing for that account. When we stop sharing, we keep an internal key that does not contain your name or email address, the nickname at that time, the reason, and the date. We keep them until we allow sharing again, also if you delete your account, so that signing up again does not undo it. You can contact us if you think it is a mistake.</p>
           <h2 id="12-account-deletion">12. Account Deletion</h2>
           <p>You may request deletion of your Roamie account.</p>
           <p>If Roamie provides an in-app account deletion feature, you can use that feature to request or complete account deletion.</p>
