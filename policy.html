@@ -115,7 +115,7 @@
       <article>
         <a class="top-link" href="support.html">Roamie Support</a>
           <h1>Roamie Privacy Policy</h1>
-          <p>Last updated: December 28, 2026</p>
+          <p>Last updated: December 31, 2026</p>
           <p>This Privacy Policy explains how Roamie collects, uses, stores, shares, and protects information when you use the Roamie mobile application, the Roamie Apple Watch companion app, related services, support pages, and any associated features that link to this Privacy Policy.</p>
           <p>Roamie is designed to help users understand their compatibility with places, nearby areas, and saved home areas. Because Roamie may use location-related information to provide these features, we believe it is important to explain our data practices clearly and specifically.</p>
           <p>Please read this Privacy Policy carefully. By using Roamie, you acknowledge that you have read and understood this Privacy Policy.</p>
@@ -393,6 +393,7 @@
             <li>Approximate location.</li>
             <li>Precise location.</li>
             <li>Location only while using the app.</li>
+            <li>Location always, which in version 1.2.0 and later also turns on Background location history (see section 11.3).</li>
           </ul>
           <p>Roamie&#39;s location-based features may work differently depending on your permission settings.</p>
           <p>If you deny or restrict location permission, Roamie may provide a fallback experience, such as manually selecting a home area or area of interest where available.</p>
@@ -443,7 +444,7 @@
           <ul>
             <li>Your Roamie account identifier (an internal ID, not your Apple ID, name, or email address).</li>
             <li>Your saved home location and home area.</li>
-            <li>Location history that the app sends to Roamie, including coordinates, time, accuracy, and the area, city, and neighborhood derived from them.</li>
+            <li>Location history that the app sends to Roamie, including coordinates, time, accuracy, and the area, city, and neighborhood derived from them. Height above sea level is not included.</li>
             <li>Your age group, gender, and the travel mood and preference scores you set during onboarding.</li>
           </ul>
           <p>We record your ATT choice on our server. Location information is shared only if it was collected while tracking was allowed. If you choose &quot;Ask App Not to Track&quot;, or later turn tracking off in iOS Settings, we do not share information collected after that with these partners. Information already shared before you changed your choice cannot be recalled from partners by Roamie.</p>
@@ -467,7 +468,7 @@
           <p>Roamie uses location information to provide location-based features while you are using the app.</p>
           <p>Location samples that the app sends to Roamie, and compatibility checks with their coordinates, are stored on our servers with their time and derived area. They are retained while your account is active and deleted when you delete your account.</p>
           <p>Location-derived information, such as a saved home area or selected area, is retained as part of your account until you change it or delete your account.</p>
-          <p>If you separately enable Background location history in Roamie Settings and grant Always location access, Roamie may receive coordinates, timestamps and accuracy in the background for your personal location history. New collection stops when you turn this setting off; previously saved history is retained until account deletion or a valid deletion request. The history archive is kept under Roamie’s control with no fixed automatic retention deadline. Temporary transfer storage is intended to expire one day after confirmed archival. This history setting does not grant permission for partner sharing; the separate tracking rules in section 9 apply.</p>
+          <p>In version 1.2.0 and later, Background location history is on whenever you grant Roamie Always location access in iOS. Roamie then receives coordinates, height above sea level, timestamps and accuracy in the background for your personal location history, even while the app is closed. There is no separate switch in the app. In version 1.1.0 and earlier, this history is collected only if you also turn on Background location history in Roamie Settings, and it does not include height. New background collection stops when you change Roamie&#39;s location access in iOS Settings to anything other than Always; previously saved history is retained until account deletion or a valid deletion request. The history archive is kept under Roamie’s control with no fixed automatic retention deadline. Temporary transfer storage is intended to expire one day after confirmed archival. Always location access does not grant permission for partner sharing; the separate tracking rules in section 9 apply.</p>
           <p>Information already shared with partners under section 9 is held by those partners under their own retention policies.</p>
           <h3 id="11-4-support-communications">11.4 Support Communications</h3>
           <p>We may retain support communications for as long as necessary to respond to your request, maintain support records, improve Roamie, and protect our legal rights.</p>
